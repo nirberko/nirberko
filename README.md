@@ -20,9 +20,9 @@
 
 ### ⚡ Open source
 
-<a href="https://github.com/ambitdb/ambitdb"><img src="./assets/readme/ambitdb.svg" width="290" alt="ambitdb"/></a> <a href="https://github.com/agentform-org/agentform"><img src="./assets/readme/agentform.svg" width="290" alt="agentform"/></a> <a href="https://github.com/nirberko/skills"><img src="./assets/readme/skills.svg" width="290" alt="skills"/></a>
+<a href="https://github.com/ambitdb/ambitdb"><img src="./assets/readme/ambitdb.svg" width="32%" alt="ambitdb"/></a> <a href="https://github.com/agentform-org/agentform"><img src="./assets/readme/agentform.svg" width="32%" alt="agentform"/></a> <a href="https://github.com/nirberko/skills"><img src="./assets/readme/skills.svg" width="32%" alt="skills"/></a>
 
-<a href="https://github.com/nirberko/otter"><img src="./assets/readme/otter.svg" width="290" alt="otter"/></a> <a href="https://github.com/nirberko/conjure"><img src="./assets/readme/conjure.svg" width="290" alt="conjure"/></a> <a href="https://github.com/nirberko/Mezrmouse"><img src="./assets/readme/Mezrmouse.svg" width="290" alt="Mezrmouse"/></a>
+<a href="https://github.com/nirberko/otter"><img src="./assets/readme/otter.svg" width="32%" alt="otter"/></a> <a href="https://github.com/nirberko/conjure"><img src="./assets/readme/conjure.svg" width="32%" alt="conjure"/></a> <a href="https://github.com/nirberko/Mezrmouse"><img src="./assets/readme/Mezrmouse.svg" width="32%" alt="Mezrmouse"/></a>
 
 <img src="./assets/readme/divider.svg" width="100%"/>
 
