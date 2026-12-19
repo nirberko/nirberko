@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="290" height="300" viewBox="0 0 290 300">
+<defs>
+<pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#c084fc" opacity=".18"/></pattern>
+<linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c084fc" stop-opacity=".16"/><stop offset="1" stop-color="#c084fc" stop-opacity="0"/></linearGradient>
+<clipPath id="scr"><rect x="12" y="12" width="266" height="150" rx="10"/></clipPath>
+</defs>
+<style>
+.m{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}.s{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+.blink{animation:b 1s steps(1) infinite}@keyframes b{50%{opacity:0}}
+</style>
+<rect x=".5" y=".5" width="289" height="299" rx="16" fill="#0d1117" stroke="#21262d"/>
+<rect x="12" y="12" width="266" height="150" rx="10" fill="#010409"/>
+<g clip-path="url(#scr)"><rect x="12" y="12" width="266" height="150" fill="url(#dots)"/><rect x="12" y="12" width="266" height="150" fill="url(#fade)"/><text x="30" y="42" class="m" font-size="11" fill="#c084fc">"add a pricing card here"</text>
+<g><rect x="70" y="58" width="150" height="88" rx="8" fill="none" stroke="#c084fc" stroke-dasharray="5 5"><animate attributeName="stroke-dashoffset" values="20;0" dur="1s" repeatCount="indefinite"/></rect></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.35;.5;.9;1" dur="4s" repeatCount="indefinite"/>
+<rect x="70" y="58" width="150" height="88" rx="8" fill="#1c1630" stroke="#c084fc"/>
+<rect x="84" y="72" width="60" height="8" rx="4" fill="#c084fc"/><rect x="84" y="88" width="100" height="6" rx="3" fill="#4b3a6b"/><rect x="84" y="100" width="80" height="6" rx="3" fill="#4b3a6b"/>
+<rect x="84" y="118" width="54" height="18" rx="9" fill="#c084fc"/></g>
+<g fill="#c084fc"><path d="M232 60l3 7 7 3-7 3-3 7-3-7-7-3 7-3z"><animateTransform attributeName="transform" type="rotate" from="0 232 70" to="360 232 70" dur="3s" repeatCount="indefinite"/></path>
+<circle cx="56" cy="130" r="2"><animate attributeName="opacity" values="0;1;0" dur="1.6s" repeatCount="indefinite"/></circle><circle cx="245" cy="128" r="2.5"><animate attributeName="opacity" values="1;0;1" dur="2s" repeatCount="indefinite"/></circle></g></g>
+<rect x="12" y="12" width="266" height="150" rx="10" fill="none" stroke="#c084fc" stroke-opacity=".35"/>
+<text x="22" y="198" class="s" font-size="19" font-weight="700" fill="#e6edf3">conjure</text>
+<rect x="153.2" y="183" width="114.8" height="20" rx="10" fill="#c084fc" fill-opacity=".12" stroke="#c084fc" stroke-opacity=".4"/>
+<text x="210.6" y="197" text-anchor="middle" class="m" font-size="10.5" fill="#c084fc">AI · EXTENSION</text>
+<text x="22" y="226" class="s" font-size="13" fill="#8b949e">Describe a UI component in English,</text>
+<text x="22" y="245" class="s" font-size="13" fill="#8b949e">watch AI inject it into any website.</text>
+<line x1="22" y1="264" x2="268" y2="264" stroke="#21262d"/>
+<circle cx="27" cy="281" r="4" fill="#c084fc"/><text x="38" y="285" class="m" font-size="11.5" fill="#8b949e">TypeScript</text>
+<text x="268" y="285" text-anchor="end" class="m" font-size="11.5" fill="#8b949e">★ 1</text>
+</svg>

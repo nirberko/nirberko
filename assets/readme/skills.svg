@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="290" height="300" viewBox="0 0 290 300">
+<defs>
+<pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#a3e635" opacity=".18"/></pattern>
+<linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a3e635" stop-opacity=".16"/><stop offset="1" stop-color="#a3e635" stop-opacity="0"/></linearGradient>
+<clipPath id="scr"><rect x="12" y="12" width="266" height="150" rx="10"/></clipPath>
+</defs>
+<style>
+.m{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}.s{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+.blink{animation:b 1s steps(1) infinite}@keyframes b{50%{opacity:0}}
+</style>
+<rect x=".5" y=".5" width="289" height="299" rx="16" fill="#0d1117" stroke="#21262d"/>
+<rect x="12" y="12" width="266" height="150" rx="10" fill="#010409"/>
+<g clip-path="url(#scr)"><rect x="12" y="12" width="266" height="150" fill="url(#dots)"/><rect x="12" y="12" width="266" height="150" fill="url(#fade)"/><text x="34" y="44" class="m" font-size="11" fill="#6b7280">claude code · 8 skills</text><g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.000;0.010;0.190;0.200;1" dur="10s" repeatCount="indefinite"/>
+<text x="34" y="78" class="m" font-size="18" fill="#e6edf3"><tspan fill="#a3e635">❯ </tspan>/learn<tspan class="blink" fill="#a3e635"> ▋</tspan></text></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.200;0.210;0.390;0.400;1" dur="10s" repeatCount="indefinite"/>
+<text x="34" y="78" class="m" font-size="18" fill="#e6edf3"><tspan fill="#a3e635">❯ </tspan>/explain<tspan class="blink" fill="#a3e635"> ▋</tspan></text></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.400;0.410;0.590;0.600;1" dur="10s" repeatCount="indefinite"/>
+<text x="34" y="78" class="m" font-size="18" fill="#e6edf3"><tspan fill="#a3e635">❯ </tspan>/tech-design<tspan class="blink" fill="#a3e635"> ▋</tspan></text></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.600;0.610;0.790;0.800;1" dur="10s" repeatCount="indefinite"/>
+<text x="34" y="78" class="m" font-size="18" fill="#e6edf3"><tspan fill="#a3e635">❯ </tspan>/cr<tspan class="blink" fill="#a3e635"> ▋</tspan></text></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.800;0.810;0.990;1.000;1" dur="10s" repeatCount="indefinite"/>
+<text x="34" y="78" class="m" font-size="18" fill="#e6edf3"><tspan fill="#a3e635">❯ </tspan>/pr-why<tspan class="blink" fill="#a3e635"> ▋</tspan></text></g>
+<g class="m" font-size="11" fill="#6b7280"><text x="34" y="112">✓ traced flow  ✓ quiz passed</text><text x="34" y="132" fill="#a3e635">✓ ready for review</text></g></g>
+<rect x="12" y="12" width="266" height="150" rx="10" fill="none" stroke="#a3e635" stroke-opacity=".35"/>
+<text x="22" y="198" class="s" font-size="19" font-weight="700" fill="#e6edf3">skills</text>
+<rect x="167.6" y="183" width="100.4" height="20" rx="10" fill="#a3e635" fill-opacity=".12" stroke="#a3e635" stroke-opacity=".4"/>
+<text x="217.8" y="197" text-anchor="middle" class="m" font-size="10.5" fill="#a3e635">AGENT SKILLS</text>
+<text x="22" y="226" class="s" font-size="13" fill="#8b949e">Eight Claude Code skills for learning</text>
+<text x="22" y="245" class="s" font-size="13" fill="#8b949e">a codebase, designing &amp; reviewing.</text>
+<line x1="22" y1="264" x2="268" y2="264" stroke="#21262d"/>
+<circle cx="27" cy="281" r="4" fill="#a3e635"/><text x="38" y="285" class="m" font-size="11.5" fill="#8b949e">HTML</text>
+<text x="268" y="285" text-anchor="end" class="m" font-size="11.5" fill="#8b949e">★ 13</text>
+</svg>

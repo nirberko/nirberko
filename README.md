@@ -1,26 +1,45 @@
-<img src="./assets/header.png">
+<div align="center">
 
-<h1 align="center">Hi 👋, I'm Nir Berko</h1>
-<h3 align="center">A passionate full stack developer from Israel</h3>
+<img src="./assets/readme/hero.svg" width="100%" alt="Nir Berko — full-stack engineer in Tel Aviv"/>
 
-- 🔭 I’m currently working at [Skyline](https://skyline.ai)
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=A3E635&center=true&vCenter=true&width=640&lines=Securing+non-human+identities+%40+Clutch;Co-founded+an+AI+real-estate+startup;Shipped+GenAI+%26+RAG+to+production;Concept+to+paying+customers+in+a+month" alt="typing"/></a>
 
-- 👯 I’m looking to collaborate on **open source projects**
-
-- 📫 How to reach me **nirberko@gmail.com**
-
-- 📄 Know about my experiences [on Linkedin](https://www.linkedin.com/in/nirberko/)
-
-- ⚡ Fun fact **Developer at days 👨‍💻, Muay Thai boxer at the night 🥊**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/nirberko" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="nirberko" height="30" width="40" /></a>
+<p>
+<a href="https://nirberko.fyi/"><img src="https://img.shields.io/badge/blog-nirberko.fyi-0d1117?style=for-the-badge&labelColor=0d1117&color=a3e635&logo=hashnode&logoColor=a3e635"/></a>
+<a href="https://www.berko.capital/"><img src="https://img.shields.io/badge/berko.capital-0d1117?style=for-the-badge&labelColor=0d1117&color=f59e0b&logo=googlehome&logoColor=f59e0b"/></a>
+<a href="https://www.linkedin.com/in/nirberko/"><img src="https://img.shields.io/badge/linkedin-nirberko-0d1117?style=for-the-badge&labelColor=0d1117&color=22d3ee&logo=linkedin&logoColor=22d3ee"/></a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://circleci.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/circleci/circleci-icon.svg" alt="circleci" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://golang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="go" width="40" height="40"/> </a> <a href="https://graphql.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/graphql/graphql-icon.svg" alt="graphql" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.jenkins.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> </a> <a href="https://jestjs.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jestjsio/jestjsio-icon.svg" alt="jest" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://webpack.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/d00d0969292a6569d45b06d3f350f463a0107b0d/icons/webpack/webpack-original-wordmark.svg" alt="webpack" width="40" height="40"/> </a> </p>
+<img src="./assets/readme/divider.svg" width="100%"/>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=nirberko&show_icons=true&locale=en&layout=compact" alt="nirberko" /></p>
+### 🧭 The path so far
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=nirberko&show_icons=true&locale=en" alt="nirberko" /></p>
+<img src="./assets/readme/timeline.svg" width="100%" alt="WeCheck 2018 → Hunters 2020 → JLL / Skyline AI 2022 → Brick AI 2025 → Clutch now"/>
+
+<img src="./assets/readme/divider.svg" width="100%"/>
+
+### ⚡ Open source
+
+<a href="https://github.com/ambitdb/ambitdb"><img src="./assets/readme/ambitdb.svg" width="290" alt="ambitdb"/></a> <a href="https://github.com/agentform-org/agentform"><img src="./assets/readme/agentform.svg" width="290" alt="agentform"/></a> <a href="https://github.com/nirberko/skills"><img src="./assets/readme/skills.svg" width="290" alt="skills"/></a>
+
+<a href="https://github.com/nirberko/otter"><img src="./assets/readme/otter.svg" width="290" alt="otter"/></a> <a href="https://github.com/nirberko/conjure"><img src="./assets/readme/conjure.svg" width="290" alt="conjure"/></a> <a href="https://github.com/nirberko/Mezrmouse"><img src="./assets/readme/Mezrmouse.svg" width="290" alt="Mezrmouse"/></a>
+
+<img src="./assets/readme/divider.svg" width="100%"/>
+
+### 🧰 Daily drivers
+
+<img src="https://skillicons.dev/icons?i=ts,react,angular,nodejs,nestjs,python,graphql,postgres,aws,kubernetes,terraform,docker,cloudflare,threejs&perline=7" alt="stack"/>
+
+<img src="./assets/readme/divider.svg" width="100%"/>
+
+### 📈 Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nirberko/nirberko/output/snake-dark.svg"/>
+  <img src="https://raw.githubusercontent.com/nirberko/nirberko/output/snake.svg" width="100%" alt="contribution snake"/>
+</picture>
+
+
+<sub>Always open to building something weird together</sub>
+
+</div>

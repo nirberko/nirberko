@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="190" viewBox="0 0 900 190">
+<defs>
+  <linearGradient id="t" gradientUnits="userSpaceOnUse" x1="60" y1="0" x2="840" y2="0"><stop offset="0" stop-color="#30363d"/><stop offset=".6" stop-color="#22d3ee"/><stop offset="1" stop-color="#a3e635"/></linearGradient>
+  <radialGradient id="pg"><stop offset="0" stop-color="#a3e635" stop-opacity=".9"/><stop offset="1" stop-color="#a3e635" stop-opacity="0"/></radialGradient>
+</defs>
+<style>
+  .m{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}.s{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+  .draw{stroke-dasharray:780;stroke-dashoffset:780;animation:d 2.4s ease-out forwards}
+  @keyframes d{to{stroke-dashoffset:0}}
+  .n{opacity:0;transform-box:fill-box;transform-origin:center;animation:pop .5s cubic-bezier(.3,1.6,.5,1) forwards}
+  @keyframes pop{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+  .ring{transform-box:fill-box;transform-origin:center;animation:r 1.8s ease-out infinite}
+  @keyframes r{from{transform:scale(1);opacity:.8}to{transform:scale(3.2);opacity:0}}
+  .run{animation:run 4s linear infinite}
+  @keyframes run{from{transform:translateX(0)}to{transform:translateX(780px)}}
+</style>
+<rect x="1" y="1" width="898" height="188" rx="16" fill="#0d1117" stroke="#21262d"/>
+<text x="28" y="34" class="m" font-size="12" fill="#6b7280">~/career $ git log --oneline --reverse</text>
+<line x1="60" y1="100" x2="840" y2="100" stroke="#21262d" stroke-width="2"/>
+<line class="draw" x1="60" y1="100" x2="840" y2="100" stroke="url(#t)" stroke-width="2"/>
+<g class="run"><circle cx="60" cy="100" r="14" fill="url(#pg)" opacity=".5"/></g>
+
+<g class="n" style="animation-delay:.2s"><circle cx="60" cy="100" r="6" fill="#0d1117" stroke="#6b7280" stroke-width="2"/>
+  <text x="60" y="78" text-anchor="middle" class="m" font-size="11" fill="#6b7280">2018</text>
+  <text x="60" y="130" text-anchor="middle" class="s" font-size="14" font-weight="600" fill="#c9d1d9">WeCheck</text>
+  <text x="60" y="148" text-anchor="middle" class="s" font-size="11" fill="#8b949e">Full Stack</text></g>
+
+<g class="n" style="animation-delay:.7s"><circle cx="255" cy="100" r="6" fill="#0d1117" stroke="#8b949e" stroke-width="2"/>
+  <text x="255" y="78" text-anchor="middle" class="m" font-size="11" fill="#6b7280">2020</text>
+  <text x="255" y="130" text-anchor="middle" class="s" font-size="14" font-weight="600" fill="#c9d1d9">Hunters</text>
+  <text x="255" y="148" text-anchor="middle" class="s" font-size="11" fill="#8b949e">Senior Tech Lead · XDR</text></g>
+
+<g class="n" style="animation-delay:1.2s"><circle cx="450" cy="100" r="6" fill="#0d1117" stroke="#22d3ee" stroke-width="2"/>
+  <text x="450" y="78" text-anchor="middle" class="m" font-size="11" fill="#6b7280">2022</text>
+  <text x="450" y="130" text-anchor="middle" class="s" font-size="14" font-weight="600" fill="#c9d1d9">JLL · Skyline AI</text>
+  <text x="450" y="148" text-anchor="middle" class="s" font-size="11" fill="#8b949e">Tech Lead, AI Engineer · patent filed</text></g>
+
+<g class="n" style="animation-delay:1.7s"><circle cx="645" cy="100" r="6" fill="#0d1117" stroke="#c084fc" stroke-width="2"/>
+  <text x="645" y="78" text-anchor="middle" class="m" font-size="11" fill="#6b7280">2025</text>
+  <text x="645" y="130" text-anchor="middle" class="s" font-size="14" font-weight="600" fill="#c9d1d9">Brick AI</text>
+  <text x="645" y="148" text-anchor="middle" class="s" font-size="11" fill="#8b949e">Co-Founder &amp; CTO · pre-seed</text></g>
+
+<g class="n" style="animation-delay:2.3s">
+  <circle class="ring" cx="840" cy="100" r="7" fill="none" stroke="#a3e635" stroke-width="2"/>
+  <circle cx="840" cy="100" r="7" fill="#a3e635"/>
+  <text x="840" y="78" text-anchor="middle" class="m" font-size="11" fill="#a3e635">NOW</text>
+  <text x="840" y="130" text-anchor="middle" class="s" font-size="14" font-weight="700" fill="#e6edf3">Clutch</text>
+  <text x="840" y="148" text-anchor="middle" class="s" font-size="11" fill="#8b949e">Senior SWE</text></g>
+</svg>

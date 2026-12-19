@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="290" height="300" viewBox="0 0 290 300">
+<defs>
+<pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#f97316" opacity=".18"/></pattern>
+<linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f97316" stop-opacity=".16"/><stop offset="1" stop-color="#f97316" stop-opacity="0"/></linearGradient>
+<clipPath id="scr"><rect x="12" y="12" width="266" height="150" rx="10"/></clipPath>
+</defs>
+<style>
+.m{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}.s{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+.blink{animation:b 1s steps(1) infinite}@keyframes b{50%{opacity:0}}
+</style>
+<rect x=".5" y=".5" width="289" height="299" rx="16" fill="#0d1117" stroke="#21262d"/>
+<rect x="12" y="12" width="266" height="150" rx="10" fill="#010409"/>
+<g clip-path="url(#scr)"><rect x="12" y="12" width="266" height="150" fill="url(#dots)"/><rect x="12" y="12" width="266" height="150" fill="url(#fade)"/><g stroke="#30363d" stroke-width="1.5"><line x1="40" y1="88" x2="100" y2="50"/><line x1="40" y1="88" x2="100" y2="126"/><line x1="100" y1="50" x2="170" y2="88"/><line x1="100" y1="126" x2="170" y2="88"/><line x1="170" y1="88" x2="240" y2="50"/><line x1="170" y1="88" x2="240" y2="126"/></g><line x1="40" y1="88" x2="100" y2="50" stroke="#f97316" stroke-width="2.5" stroke-dasharray="80" stroke-dashoffset="80">
+<animate attributeName="stroke-dashoffset" values="80;80;0;0;80" keyTimes="0;0.00;0.15;.9;1" dur="4s" repeatCount="indefinite"/></line><line x1="100" y1="50" x2="170" y2="88" stroke="#f97316" stroke-width="2.5" stroke-dasharray="80" stroke-dashoffset="80">
+<animate attributeName="stroke-dashoffset" values="80;80;0;0;80" keyTimes="0;0.20;0.35;.9;1" dur="4s" repeatCount="indefinite"/></line><line x1="170" y1="88" x2="240" y2="50" stroke="#f97316" stroke-width="2.5" stroke-dasharray="80" stroke-dashoffset="80">
+<animate attributeName="stroke-dashoffset" values="80;80;0;0;80" keyTimes="0;0.40;0.55;.9;1" dur="4s" repeatCount="indefinite"/></line><circle cx="40" cy="88" r="9" fill="#010409" stroke="#6b7280" stroke-width="2"><animate attributeName="stroke" values="#6b7280;#6b7280;#f97316;#f97316;#6b7280" keyTimes="0;0.00;0.02;.9;1" dur="4s" repeatCount="indefinite"/></circle><text x="40" y="112" text-anchor="middle" class="m" font-size="9.5" fill="#8b949e">key</text><circle cx="100" cy="50" r="9" fill="#010409" stroke="#6b7280" stroke-width="2"><animate attributeName="stroke" values="#6b7280;#6b7280;#f97316;#f97316;#6b7280" keyTimes="0;0.15;0.17;.9;1" dur="4s" repeatCount="indefinite"/></circle><text x="100" y="35" text-anchor="middle" class="m" font-size="9.5" fill="#8b949e">role</text><circle cx="100" cy="126" r="9" fill="#010409" stroke="#30363d" stroke-width="2"/><text x="100" y="150" text-anchor="middle" class="m" font-size="9.5" fill="#8b949e">group</text><circle cx="170" cy="88" r="9" fill="#010409" stroke="#6b7280" stroke-width="2"><animate attributeName="stroke" values="#6b7280;#6b7280;#f97316;#f97316;#6b7280" keyTimes="0;0.35;0.37;.9;1" dur="4s" repeatCount="indefinite"/></circle><text x="170" y="112" text-anchor="middle" class="m" font-size="9.5" fill="#8b949e">server</text><circle cx="240" cy="50" r="9" fill="#010409" stroke="#6b7280" stroke-width="2"><animate attributeName="stroke" values="#6b7280;#6b7280;#f97316;#f97316;#6b7280" keyTimes="0;0.55;0.57;.9;1" dur="4s" repeatCount="indefinite"/></circle><text x="240" y="35" text-anchor="middle" class="m" font-size="9.5" fill="#8b949e">db</text><circle cx="240" cy="126" r="9" fill="#010409" stroke="#30363d" stroke-width="2"/><text x="240" y="150" text-anchor="middle" class="m" font-size="9.5" fill="#8b949e">bucket</text><text x="24" y="152" class="m" font-size="9.5" fill="#f97316">REACH key → db  · 3 hops · 2024-03-01<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.6;.65;.9;1" dur="4s" repeatCount="indefinite"/></text></g>
+<rect x="12" y="12" width="266" height="150" rx="10" fill="none" stroke="#f97316" stroke-opacity=".35"/>
+<text x="22" y="198" class="s" font-size="19" font-weight="700" fill="#e6edf3">AmbitDB</text>
+<rect x="153.2" y="183" width="114.8" height="20" rx="10" fill="#f97316" fill-opacity=".12" stroke="#f97316" stroke-opacity=".4"/>
+<text x="210.6" y="197" text-anchor="middle" class="m" font-size="10.5" fill="#f97316">GRAPH DATABASE</text>
+<text x="22" y="226" class="s" font-size="13" fill="#8b949e">Who can reach what, today or any day</text>
+<text x="22" y="245" class="s" font-size="13" fill="#8b949e">in the past. A fast access-graph DB.</text>
+<line x1="22" y1="264" x2="268" y2="264" stroke="#21262d"/>
+<circle cx="27" cy="281" r="4" fill="#f97316"/><text x="38" y="285" class="m" font-size="11.5" fill="#8b949e">Rust</text>
+<text x="268" y="285" text-anchor="end" class="m" font-size="11.5" fill="#8b949e">★ 1</text>
+</svg>
